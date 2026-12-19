@@ -1,34 +1,14 @@
-# Naveen V — Portfolio
+# Naveenux Portfolio — ready for GitHub Pages
 
-This is the static GitHub Pages build of the latest portfolio. There is no build step, package installation, or backend required.
+IMPORTANT: Use this new ZIP. The fixed and tested homepage is named exactly index.html.
 
-## Publish on GitHub Pages
+1. Extract this ZIP into a new folder named Naveenux-READY-TO-UPLOAD.
+2. Open that extracted folder. Select ALL files INSIDE it (index.html, images, fonts, and PDF); do not upload the ZIP or the enclosing folder.
+3. Open https://github.com/naveenvworkmail-cmd/Naveenux
+4. Select Add file > Upload files. Drag the selected files into the upload area. The file name must be index.html, NOT index (5).html or anything with a number.
+5. Commit the upload to main. The new index.html will replace the old homepage.
+6. Wait for the Pages deployment to complete in Actions. Then visit https://naveenvworkmail-cmd.github.io/Naveenux/ and refresh.
 
-1. Extract the ZIP. Open the extracted **Naveen-Portfolio-GitHub** folder.
-2. Upload the contents (not the ZIP and not the enclosing folder) to the root of your GitHub repository. Preserve the entire **assets** folder and its subfolders. Ensure **index.html** and **.nojekyll** are at the root. If replacing an existing site, replace its old index.html.
-3. Commit the files to the branch you want to publish (normally **main**).
-4. In the repository, go to **Settings → Pages**.
-5. Under **Build and deployment**, choose **Deploy from a branch**. Choose **main** and **/(root)**, then click **Save**.
-6. After deployment, open the website URL displayed in the Pages settings (usually https://USERNAME.github.io/REPOSITORY/).
+The HTML is self-contained, with all images, fonts, and the resume embedded. The 54 original asset files are also provided alongside it for convenience. There is no assets subfolder and no dependency on externally uploaded image paths.
 
-Official setup guide: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
-
-## Portfolio
-
-- Landing page and responsive navigation
-- Portfolio Works and the responsive all-projects gallery
-- Analytic AI — Generative Journey Automation
-- AI-powered Sales Dashboard
-- Design System
-- Chargeasy
-- Case study back navigation, project-to-project carousels, contact and resume download
-
-All case studies remain in index.html using the original hash routing and embedded page architecture. All original raster images, SVG image files, fonts and resume are stored locally under assets/. Inline SVG icons and interface markup remain in the original HTML. Asset references are relative so the site works under a GitHub Pages repository path.
-
-## Local preview
-
-For an HTTP preview, open a terminal in this directory and run:
-
-    python -m http.server 8000
-
-Then open http://localhost:8000/ in a browser.
+All four case studies, navigation, carousel, full screen previews, and responsive styles are preserved.
